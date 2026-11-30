@@ -360,3 +360,31 @@ def get_available_devices() -> frozenset[str]:
         devices.add("supa")
 
     return frozenset(devices)
+
+from .response_guard import (
+    CalcRunner,
+    ClaimVerifier,
+    ContextBudgeter,
+    GenerationClient,
+    GuardConfig,
+    GuardOutcome,
+    GuardRequest,
+    GuardTelemetry,
+    OutputStatus,
+    ResponseGuard,
+    RouteTier,
+    TaskRouter,
+)
+from .self_tuning import (
+    CuratedDataset,
+    DatasetBuilder,
+    EvalResult,
+    EvalSuite,
+    LoopDecision,
+    LoopReport,
+    RoundSummary,
+    SelfTuningLoop,
+    TraceRecord,
+    TrainerBackend,
+    TuningConfig,
+)
